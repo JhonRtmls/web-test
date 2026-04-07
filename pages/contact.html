@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Gestoo | Punta Arenas</title>
+  <meta name="description"
+    content="Contáctanos para cotizar tu evento en Punta Arenas. Gestoo diseña experiencias sorprendentes para empresas y personas.">
+  <link rel="icon" type="image/png" href="../img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/inner.css">
+</head>
+
+<body>
+
+  <!-- ============ BACKGROUND ILLUSTRATION ============ -->
+  <img src="../img/pinguino.svg" alt="" class="bg-illustration bg-pinguino">
+
+  <div id="cursor" class="cursor"></div>
+  <div id="cursorFollower" class="cursor-follower"></div>
+
+  <!-- ============ NAVBAR (Interior con Inicio) ============ -->
+  <header id="navbar" class="navbar scrolled">
+    <div class="container nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <img src="../img/logo.png" alt="Gestoo">
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Inicio</a> <!-- Nuevo link de Inicio -->
+        <a href="about.html">Nosotros</a>
+        <a href="services.html">Servicios</a>
+        <a href="works.html">Proyectos</a>
+        <a href="contact.html" class="btn-nav">Hablemos</a>
+      </nav>
+      <button class="nav-burger" id="navBurger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <a href="../index.html">Inicio</a> <!-- Agregar aquí también -->
+      <a href="about.html">Nosotros</a>
+      <a href="services.html">Servicios</a>
+      <a href="works.html">Proyectos</a>
+      <a href="contact.html">Contacto</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <main>
+
+      <!-- ============ PAGE HERO ============ -->
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <div class="reveal">
+            <span class="tag">Canales Directos</span>
+            <h1 class="page-title">¿Listo para elevar tu <br><span class="gradient-text">próximo desafío?</span></h1>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- Contact Section -->
+      <section class="section">
+        <div class="container content-contained">
+          <div class="contact-grid">
+
+            <!-- Info -->
+            <div class="contact-info reveal">
+              <h2 class="section-title" style="font-size: 2.5rem; margin-bottom: 2rem;">Hablemos de <br><em>tu
+                  visión.</em></h2>
+              <p>Desde la Patagonia para todo Chile, transformamos la complejidad en experiencias memorables. Cuéntanos
+                qué tienes en mente.</p>
+
+              <div class="contact-details">
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <img src="../img/contacto_icons/location.svg" alt="Ubicación">
+                  </div>
+                  <div class="contact-item-text">
+                    <label>Ubicación</label>
+                    <p>Av. Independencia 313, <br> Punta Arenas, Magallanes, Chile</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <img src="../img/contacto_icons/mail.svg" alt="Email">
+                  </div>
+                  <div class="contact-item-text">
+                    <label>Email Corporativo</label>
+                    <a href="mailto:contacto@gestoo.cl">contacto@gestoo.cl</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <img src="../img/contacto_icons/whatsapp.svg" alt="WhatsApp">
+                  </div>
+                  <div class="contact-item-text">
+                    <label>WhatsApp Business</label>
+                    <a href="tel:+56981887723">+56 9 8188 7723</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-socials reveal" style="margin-top: 2.5rem;">
+                <a href="https://www.instagram.com/agenciagestoo/" target="_blank" rel="noopener" class="social-icon-btn">
+                  <img src="../img/redes_sociales_icons/instagram.svg" alt="Instagram">
+                </a>
+                <a href="https://www.linkedin.com/in/agenciagestoo/" target="_blank" rel="noopener" class="social-icon-btn">
+                  <img src="../img/redes_sociales_icons/linkedin.svg" alt="LinkedIn">
+                </a>
+                <a href="https://www.facebook.com/AgenciaGestoo" target="_blank" rel="noopener" class="social-icon-btn">
+                  <img src="../img/redes_sociales_icons/facebook.svg" alt="Facebook">
+                </a>
+                <a href="https://www.youtube.com/@AgenciaGestoo" target="_blank" rel="noopener" class="social-icon-btn">
+                  <img src="../img/redes_sociales_icons/youtube.svg" alt="YouTube">
+                </a>
+              </div>
+            </div>
+
+            <!-- Form -->
+            <div class="reveal">
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="empresa">Empresa / Institución</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu organización">
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="email">Email de Contacto *</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="+56 9 xxxx xxxx">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="servicio">Servicio de Interés *</label>
+                  <select id="servicio" name="servicio" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="corporativo">Consultoría B2B</option>
+                    <option value="mice">Turismo MICE / Congresos</option>
+                    <option value="audiovisual">Producción Audiovisual</option>
+                    <option value="branding">Identidad de Marca</option>
+                    <option value="otro">Otro Requerimiento</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="mensaje">Detalles del Desafío *</label>
+                  <textarea id="mensaje" name="mensaje"
+                    placeholder="Cuéntanos brevemente sobre los objetivos de tu proyecto..." required></textarea>
+                </div>
+
+                <div class="form-submit">
+                  <button type="submit" class="btn-primary btn-lg" id="submitBtn">
+                    Enviar Requerimiento →
+                  </button>
+                </div>
+
+                <div id="formSuccess"
+                  style="display:none; padding:1.5rem; background:rgba(var(--accent-rgb), 0.1); border:1px solid var(--border-accent); border-radius:var(--radius); color:var(--accent-light); font-weight:var(--fw-semibold);">
+                  ✓ Solicitud recibida. Un consultor se pondrá en contacto pronto.
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ============ FOOTER (Sincronizado) ============ -->
+    <footer class="footer">
+      <div class="container content-contained">
+        <div class="footer-grid">
+          <div class="footer-brand footer-col">
+            <a href="../index.html" class="nav-logo">
+              <img src="../img/logo.png" alt="Gestoo" style="height:40px; filter:brightness(0) invert(1);">
+            </a>
+            <p>Potenciando negocios a través de experiencias creativas.<br>Punta Arenas, Chile.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Agencia</h4>
+            <a href="about.html">Quiénes somos</a>
+            <a href="services.html">Nuestros servicios</a>
+            <a href="works.html">Proyectos</a>
+            <a href="contact.html">Contacto</a>
+          </div>
+          <div class="footer-col">
+            <h4>Especialidades</h4>
+            <p>Marketing B2B</p>
+            <p>Producción MICE</p>
+            <p>Alquiler de Equipos</p>
+            <p>Consultoría de Marca</p>
+          </div>
+          <div class="footer-col">
+            <h4>Magallanes</h4>
+            <a href="mailto:contacto@gestoo.cl">contacto@gestoo.cl</a>
+            <p>Punta Arenas, Chile</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 Gestoo Creative Agency.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+      // Form submit handler simple
+      document.getElementById('contactForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const btn = document.getElementById('submitBtn');
+        btn.textContent = 'Enviando...';
+        btn.disabled = true;
+        setTimeout(() => {
+          document.getElementById('formSuccess').style.display = 'block';
+          btn.style.display = 'none';
+          this.reset();
+        }, 1200);
+      });
+    </script>
+</body>
+
+</html>
+
+<script src="../js/main.js"></script>
+<script>
+  // Form submit handler (demo — conectar a backend o formspree.io)
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = 'Enviando...';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('formSuccess').style.display = 'block';
+      btn.style.display = 'none';
+      this.reset();
+    }, 1200);
+  });
+</script>
+</body>
+
+</html>
